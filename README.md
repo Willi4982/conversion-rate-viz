@@ -1,6 +1,6 @@
 # Interactive Conversion Line Chart
 
-Dark-themed dashboard for exploring A/B test conversion rates. The view consumes the provided `data.json`, calculates conversion percentages, and renders interactive lines with hover insights, zoom controls, theming, and export support.
+Dashboard for exploring A/B test conversion rates. The view consumes the provided `data.json`, calculates conversion percentages, and renders interactive lines with hover insights, zoom controls, theming, and export support.
 
 ## Stack
 
@@ -36,8 +36,3 @@ Open `http://localhost:5173` to view the dashboard. The data is bundled with the
 - `npm run build` – type-check and build the production bundle
 - `npm run preview` – preview the production build locally
 - `npm run deploy` – build and publish the `dist` folder to GitHub Pages (runs `npm run build` automatically)
-
-## Notes
-
-- Before deploying, run `npm run build` once locally to ensure the bundle compiles without errors.
-- To publish on GitHub Pages: configure the repository to serve from the `gh-pages` branch, run `npm run deploy`, and let the `gh-pages` CLI push the latest `dist` output.
