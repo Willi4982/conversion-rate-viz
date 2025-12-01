@@ -1,0 +1,104 @@
+.app {
+  min-height: 100vh;
+  background: var(--surface-app);
+  padding: 2.5rem clamp(1rem, 4vw, 3rem);
+  color: var(--text-primary);
+}
+
+.panel {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.5rem, 2vw, 2.15rem);
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.exportButton {
+  border: none;
+  border-radius: 12px;
+  padding: 0.8rem 1.35rem;
+  background: var(--accent-primary);
+  color: var(--accent-foreground);
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 15px 40px var(--accent-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exportButton:disabled {
+  opacity: 0.6;
+  cursor: wait;
+  box-shadow: none;
+}
+
+.exportButton:not(:disabled):hover {
+  transform: translateY(-1px);
+}
+
+.controlsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(0.5rem, 2vw, 1.25rem);
+  align-items: flex-start;
+}
+
+.controlsRow > :first-child {
+  flex: 1 1 320px;
+  min-width: 260px;
+}
+
+.controlsRow > :not(:first-child) {
+  flex: 0 0 auto;
+}
+
+.variationBlock {
+  width: 100%;
+}
+
+.chartSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.summaryNote {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 960px) {
+  .controlsRow {
+    gap: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .headerActions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
